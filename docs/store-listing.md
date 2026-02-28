@@ -74,5 +74,4 @@ Used to save user preferences locally (API key, selected AI model, excluded fold
 ---
 
 ## Privacy Policy URL
-https://[your-github-username].github.io/tidymarks/privacy-policy.html
-(Deploy docs/ folder to GitHub Pages)
+https://jameschuai.github.io/tidymarks/privacy-policy.html
